@@ -1,0 +1,6 @@
+theme: minima
+
+# Disable GitHub Pages metadata plugin for local development
+plugins:
+  - jekyll-feed
+  # Remove jekyll-github-metadata to avoid GitHub API calls
